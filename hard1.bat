@@ -1,0 +1,1 @@
+pytest .\task_1_hard\test.py -v

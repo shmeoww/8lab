@@ -1,7 +1,7 @@
 class SmartAlarm:
     def __init__(self, hour=7, minute=0):
-        self.hour = hour
-        self.minute = minute
+        self._hour = hour
+        self._minute = minute
         self._on = False
     
     @property
@@ -35,4 +35,4 @@ class SmartAlarm:
 a = SmartAlarm()
 a.hour = 9
 a.on = True
-print(a.on)
+print(a.hour)
